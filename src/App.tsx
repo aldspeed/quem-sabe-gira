@@ -531,7 +531,7 @@ export default function App() {
           }}
           className="cursor-pointer font-display text-xl font-bold tracking-tight whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-400 sm:text-2xl"
         >
-          Roleta Bíblica
+          Quem sabe, GIRA!
         </button>
 
         <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
