@@ -1,0 +1,6 @@
+{
+  "name": "Roleta Bíblica",
+  "description": "Jogo de perguntas e respostas bíblicas com roleta interativa, categorias coloridas, fases com dificuldade progressiva, fogos de artifício, reações animadas, placar e pódio de vitória.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
